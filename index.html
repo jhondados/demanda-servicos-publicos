@@ -54,7 +54,7 @@ input,textarea{outline:none}
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 <script type="text/babel" data-presets="react">
 const CFG={"slug": "demanda-servicos-publicos", "titulo": "Previsão de Demanda", "vertical": "Governança", "descricao": "Previsão de demanda por serviços públicos (saúde, educação, assistência) com IA para dimensionar recursos e reduzir filas.", "ia": ["Time Series", "ML", "Forecasting"], "demo": "forecast", "fonte": "DataSUS + IBGE", "fonteUrl": "https://datasus.saude.gov.br", "kpis": [{"label": "MAPE", "value": "5.1%", "delta": "-2%"}, {"label": "Serviços", "value": "48", "delta": ""}, {"label": "Fila", "value": "-34%", "delta": ""}, {"label": "Cobertura", "value": "96%", "delta": ""}], "chartType": "line", "chartLabel": "Demanda Projetada", "series": [58.6, 61.7, 59.2, 67.1, 68.6, 70.9, 80.7, 80.8, 86.7, 82.1, 83.5, 76.0, 76.6, 70.6, 66.7, 73.3, 74.0, 84.1, 86.3, 95.4, 94.6, 91.4, 93.9, 86.8], "features": ["Previsão por serviço e região", "Dimensionamento de recursos", "Redução de filas", "Alocação preventiva"], "color": "#6366f1", "icon": "🏛️", "portfolioUrl": "https://jhondados.github.io/portfolio", "githubUser": "jhondados"};
 const {useState,useEffect,useRef,useMemo}=React;
